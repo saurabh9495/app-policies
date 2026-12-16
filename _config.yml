@@ -1,0 +1,7 @@
+title: App policies
+description: Privacy policies and support pages for apps by Saurabh Kumar
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
