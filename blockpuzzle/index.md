@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "Block Puzzle Classic Pro: Support"
+title: "Block Puzzle Professional: Support"
 ---
 
-# Block Puzzle Classic Pro: Support
+# Block Puzzle Professional: Support
 
 Need help, found a bug or have an idea? Email saurabhkumar4829@gmail.com with your device model and iOS version.
 

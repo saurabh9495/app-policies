@@ -1,13 +1,13 @@
 ---
 layout: default
-title: "Block Puzzle Classic Pro: Privacy Policy"
+title: "Block Puzzle Professional: Privacy Policy"
 ---
 
-# Block Puzzle Classic Pro: Privacy Policy
+# Block Puzzle Professional: Privacy Policy
 
 _Effective date: 17 December 2026._
 
-Block Puzzle Classic Pro ("the game") is made by Saurabh Kumar ("I", "me").
+Block Puzzle Professional ("the game") is made by Saurabh Kumar ("I", "me").
 
 ## The short version
 
