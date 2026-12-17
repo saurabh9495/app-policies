@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "Just Do It Anytime: Support"
+title: "Anytime Tasks: Support"
 ---
 
-# Just Do It Anytime: Support
+# Anytime Tasks: Support
 
 Need help? Email saurabhkumar4829@gmail.com and I'll get back to you.
 
@@ -19,9 +19,9 @@ Open Settings > Sign in to sync, and sign in with the same Apple or Google accou
 Settings > Delete Account. This permanently removes your account and all synced data.
 
 **Location reminders don't fire.**
-Check that location access is allowed for Just Do It Anytime in iOS Settings > Privacy & Security > Location Services, and that notifications are on.
+Check that location access is allowed in iOS Settings > Privacy & Security > Location Services > Anytime (the app's name on your Home Screen), and that notifications are on.
 
 **The Focus timer isn't on my Lock Screen.**
-Make sure Live Activities are allowed for the app in iOS Settings > Just Do It Anytime.
+Make sure Live Activities are allowed for the app in iOS Settings > Anytime.
 
 [Privacy Policy](privacy.html)

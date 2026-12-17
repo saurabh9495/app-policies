@@ -1,13 +1,13 @@
 ---
 layout: default
-title: "Just Do It Anytime: Privacy Policy"
+title: "Anytime Tasks: Privacy Policy"
 ---
 
-# Just Do It Anytime: Privacy Policy
+# Anytime Tasks: Privacy Policy
 
-_Effective date: 16 December 2026._
+_Effective date: 17 December 2026._
 
-Just Do It Anytime ("the app") is made by Saurabh Kumar ("I", "me"). This policy explains what the app collects, why, and the choices you have.
+Anytime Tasks ("the app") is made by Saurabh Kumar ("I", "me"). This policy explains what the app collects, why, and the choices you have.
 
 ## The short version
 
@@ -27,7 +27,7 @@ Just Do It Anytime ("the app") is made by Saurabh Kumar ("I", "me"). This policy
 | Your email address and name, as shared by Apple or Google | To create and identify your account. With Sign in with Apple you can choose to hide your email. |
 | An account ID | To keep your data separate from other users' |
 | Tasks, projects, workspaces, tags, custom lists, timers and focus history | To sync them across your devices |
-| Photos and files you attach to tasks | To sync the attachments |
+| Photos and links you attach to tasks | To sync the attachments |
 | The place you attach to a task (its name and coordinates) | To sync location reminders |
 
 **Location.** The app asks for location access only when you attach a place to a task, so it can remind you when you arrive. Your live location is checked on your device by iOS and is never sent to me or stored by the app. Only the place you chose is saved with the task.
